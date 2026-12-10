@@ -1,0 +1,109 @@
+/* Basic Reset */
+* {box-sizing:border-box; margin:0; padding:0;}
+
+/* Overall Page */
+body {background-color: #17151f; color: #eeeeee; font-family: 'Inter', sans-serif; line-height:1.6; padding:40px}
+
+/* Main Sections */
+@keyframes dojoReveal {from {opacity: 0; transform: translateY(24px);}
+    to {opacity: 1; transform: translateY(0);}}
+
+.profile-layout.revealed {
+    animation: dojoReveal 0.8s ease both;
+}
+.section {max-width:1000px; margin:0 auto; padding:80px 0;}
+
+.hero, #dojo, #challenge, #finale {text-align:center;}
+.hero {padding: 100px 20px;}
+
+.profile-layout{align-items: center; display: grid; gap: 40px; grid-template-columns: 1fr 1fr;}
+
+.profile-card {position: relative; background-color: #292432; border: 1px solid #51445f; border-radius: 12px; padding: 35px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);}
+.profile-card h3 {color: #c6a8ed}
+.profile-card p {color: #c5bfce}
+
+.profile-intro {font-size: 1.1rem;}
+.profile-intro strong {color: #b69adf;}
+
+.eyebrow {color: #b69adf; font-weight: 600;font-size: 0.8rem; letter-spacing: 3px; text-transform: uppercase;}
+.eyebrow::after {content: ""; display: block; width: 35px; height: 2px; background-color: #8d75a9; margin: 10px auto 0;}
+
+.profile-intro .eyebrow::after {margin-left: 78px;}
+
+#finale .purple-text {color: #b69adf; font-weight: 700;}
+
+/* Headings */
+h1, h2, h3 {font-family: 'Cinzel', serif; line-height:1.2; margin-bottom:20px}
+
+h1 {font-size: 3.2rem; font-weight: 600;}
+h2 {font-size: 2.2rem; font-weight: 500;}
+h3 {font-size: 1.7rem; font-weight: 600;}
+
+/* Paragraphs */
+p {margin-bottom: 16px}
+
+/* Buttons Basics */ 
+button {color: inherit; cursor: pointer;font: inherit;}
+
+button:focus-visible {outline: 2px solid #c6a8ed; outline-offset: 4px;}
+
+/* Main Buttons */
+#enter-button, #game-button {appearance: none;background-color: #514064; color: #eeeeee;border: 1px solid #8d75a9; border-radius: 6px; padding: 12px 24px; transition: background-color 0.2s ease, transform 0.2s ease;}
+
+#enter-button:hover, #game-button:hover {background-color: #66517e; transform: translateY(-2px); margin-bottom: 16px;}
+
+#game-button.strike-ready {background-color: #8d75a9; border-color: #c6a8ed; box-shadow: 0 0 18px rgba(198, 168, 237, 0.3);}
+
+/* Sword Buttons */
+.sword-container {display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin-bottom: 16px}
+
+.sword {align-items: center; display: flex; flex-direction: column; gap: 12px; justify-content: center; position: relative; overflow: hidden;
+width: 150px; min-height: 180px;
+background-color: #292432; border: 1px solid #51445f; border-radius: 12px;
+transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;}
+
+.sword span {font-family: 'Cinzel', serif; font-size: 2.4rem; font-weight: 500; color: #c6a8ed; text-shadow: 0 0 12px rgba(198, 168, 237, 0.2);}
+
+.sword small {font-family: 'Inter', sans-serif; font-size: 0.85rem;}
+
+.sword:hover {transform: translateY(-5px); border-color: #b69adf; background-color:#332b3d; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);}
+
+.sword::before {content: ""; width: 1px; height: 45px; background: linear-gradient(to bottom, transparent,#b69adf, transparent); position: absolute; top: 15px; right: 15px; opacity: 0.5;}
+
+.sword.selected {border-color: #c6a8ed; background-color: #382e46; box-shadow: 0 0 18px rgba(198, 168, 237, 0.15);}
+
+#sword-message {min-height: 3.2em; display: flex; justify-content: center; align-items: center; text-align: center; transition: opacity 0.3s ease;}
+
+#sword-message {opacity: 1; transition: opacity 0.25s ease;}
+#sword-message.fade {opacity: 0;}
+
+/* Decorative Divider */
+.section-divider {display: flex; align-items: center; gap: 16px; max-width: 500px; margin: 35px auto; color: #b69adf;}
+.section-divider::before, .section-divider::after {content: ""; flex: 1; height: 1px; background-color: #66517e;}
+.section-divider span {font-size: 0.9rem;}
+
+.hero-divider {display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 24px; color: #b69adf;}
+.hero-divider::before, .hero-divider::after {content:""; width: 32px; height: 1px; background-color: #66517e;}
+
+/* Decorative Additional Elements */
+.profile-card::before,
+.profile-card::after {content: ""; position: absolute; width: 18px; height: 18px; border-color: #b69adf; border-style: solid;}
+.profile-card::before {top: 10px; left: 10px; border-width: 1px 0 0 1px;}
+.profile-card::after {bottom: 10px; right: 10px; border-width: 0 1px 1px 0;}
+
+.compass-detail {display: flex; justify-content: center; align-items: center; gap: 14px; margin: 18px 0 28px; color: #8d75a9; font-size: 0.8rem;}
+.compass-symbol {color: #c6a8ed; font-size: 1.5rem;}
+#compass-button {background: none; border: none; color: #c6a8ed; font-size: 1.5rem; transition: transform 0.3s ease;}
+
+#compass-button:hover {transform: rotate(90deg);}
+
+#compass-message {min-height: 3em; text-align: center; opacity: 0; transition: opacity 0.4s ease;}
+
+#compass-message.visible {opacity: 1;}
+
+/* Footer */
+.site-footer {text-align: center; margin-top: 40px; padding: 40px 20px 20px;}
+.footer-divider {display: flex; justify-content: center; align-items: center; gap: 14px; max-width: 300px; margin: 0 auto 25px; color: #b69adf;}
+.footer-divider::before, .footer-divider::after {content:""; flex: 1; height: 1px; background-color: #51445f;}
+.site-footer p {font-family: 'Cinzel', serif; font-size: 0.8rem; letter-spacing: 2px; color: #b69adf;}
+.site-footer .footer-credit {font-family: 'Inter', sans-serif; font-size: 0.7rem; letter-spacing: 1px;color: #8d8498;}
